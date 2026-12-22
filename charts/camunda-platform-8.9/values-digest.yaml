@@ -61,5 +61,5 @@ identity:
   # https://hub.docker.com/r/camunda/identity/tags
   image:
     repository: camunda/identity
-    tag: 8.9.17
-    digest: "sha256:eb72d90ff016d7fdf856c4f3324bc29270c5632f23ecf7cbd203bdaaf06aaa8a"
+    tag: 8.9.18
+    digest: "sha256:ed3ba6c42a5dc85470d1ffcb73b2e07bff7ffd5b17e917538dea3c7b83408e81"
